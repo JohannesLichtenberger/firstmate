@@ -1,0 +1,31 @@
+lower-badge-idle base rc=0
+state=pending
+content=old prompt response text
+
+lower-badge-idle target rc=0
+state=empty
+content=
+
+lower-badge-wrapped base rc=0
+state=pending
+content=old prompt response text
+
+lower-badge-wrapped target rc=0
+state=pending
+content=fix the login bug
+
+lower-badge-popup base rc=0
+state=pending
+content=/exit Exit the CLI /context Visualize context
+
+lower-badge-popup target rc=0
+state=pending
+content=/exit
+
+lower-title-idle base rc=0
+state=pending
+content=old prompt response text
+
+lower-title-idle target rc=0
+state=empty
+content=

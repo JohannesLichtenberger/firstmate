@@ -1,0 +1,133 @@
+lab provision exit=0:  
+capture lower-badge-idle:
+────────────────────────────────────────────────────────────────────────────────
+❯ old prompt
+response text
+────────────────────────────────────────────────────────────────────── ↯ /fast ─
+❯
+────────────────────────────────────────────────────────────────────────────────
+  → repo git:(main)
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+
+product state: rc=0 output='empty' stderr=''
+product content: rc=0 output='' stderr=''
+capture lower-badge-wrapped:
+────────────────────────────────────────────────────────────────────────────────
+❯ old prompt
+response text
+────────────────────────────────────────────────────────────────────── ↯ /fast ─
+❯ fix the login
+  bug
+────────────────────────────────────────────────────────────────────────────────
+  → repo git:(main)
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+
+product state: rc=0 output='pending' stderr=''
+product content: rc=0 output='fix the login bug' stderr=''
+capture lower-badge-popup:
+────────────────────────────────────────────────────────────────────────────────
+❯ old prompt
+response text
+────────────────────────────────────────────────────────────────────── ↯ /fast ─
+❯ /exit
+────────────────────────────────────────────────────────────────────────────────
+  → repo git:(main)
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+  ❯ /exit    Exit the CLI
+    /context    Visualize context
+
+product state: rc=0 output='pending' stderr=''
+product content: rc=0 output='/exit' stderr=''
+capture lower-title-idle:
+────────────────────────────────────────────────────────────────────────────────
+❯ old prompt
+response text
+────────────────────────────────────────────────────────────────────── Andrew ──
+❯
+────────────────────────────────────────────────────────────────────────────────
+  → repo git:(main)
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+
+product state: rc=0 output='empty' stderr=''
+product content: rc=0 output='' stderr=''
+capture lower-title-wrapped:
+────────────────────────────────────────────────────────────────────────────────
+❯ old prompt
+response text
+────────────────────────────────────────────────────────────────────── Andrew ──
+❯ fix the login
+  bug
+────────────────────────────────────────────────────────────────────────────────
+  → repo git:(main)
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+
+product state: rc=0 output='pending' stderr=''
+product content: rc=0 output='fix the login bug' stderr=''
+capture lower-title-popup:
+────────────────────────────────────────────────────────────────────────────────
+❯ old prompt
+response text
+────────────────────────────────────────────────────────────────────── Andrew ──
+❯ /exit
+────────────────────────────────────────────────────────────────────────────────
+  → repo git:(main)
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+  ❯ /exit    Exit the CLI
+    /context    Visualize context
+
+product state: rc=0 output='pending' stderr=''
+product content: rc=0 output='/exit' stderr=''
+Waiting for the weekly quota reset shown by Claude: 284 seconds
+Waiting for the weekly quota reset shown by Claude: 254 seconds
+Waiting for the weekly quota reset shown by Claude: 224 seconds
+Waiting for the weekly quota reset shown by Claude: 194 seconds
+Waiting for the weekly quota reset shown by Claude: 164 seconds
+Waiting for the weekly quota reset shown by Claude: 134 seconds
+Waiting for the weekly quota reset shown by Claude: 104 seconds
+Waiting for the weekly quota reset shown by Claude: 74 seconds
+Waiting for the weekly quota reset shown by Claude: 44 seconds
+Waiting for the weekly quota reset shown by Claude: 14 seconds
+product submit: rc=0 output='empty' stderr=''
+capture reply-after-reset:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+❯ Reply with exactly DOORBELL_AFTER_RESET_7391 and nothing else. This is a wrapped composer delivery check. This is a
+  wrapped composer delivery check. This is a wrapped composer delivery check. This is a wrapped composer delivery
+  check.
+
+● DOORBELL_AFTER_RESET_7391
+
+✻ Worked for 0s · done 10:00 PM
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                     ◉ xhigh · /effort
+───────────────────────────────────────────────────────────────────────────────────────────────────────── Doorbell Lab ─
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent
+
+lab teardown exit=0:  

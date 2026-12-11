@@ -1,0 +1,450 @@
+lab provision exit=0:  
+capture fast-startup:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                    Fast mode requires usage credits · /usage-credits to turn them on
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent
+
+product state: rc=0 output='empty' stderr=''
+capture fast-command-popup:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ❯ /fast                                  Toggle fast mode (Opus 5.5)
+    /artifact-diagramming                  Diagramming guidance for Artifacts
+    /artifact-capabilities                 Runtime capabilities for published Artifacts
+    /artifacts                             Browse your published and shared artifacts
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ /fast
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+
+capture fast-capability:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔ Fast mode requires usage credits · /usage-credits to turn them on ▔
+  ↯ Fast mode
+  High-speed mode for Opus 5.5. Draws from usage credits at a higher rate. Separate rate limits apply.
+
+  ℹ Fast mode requires usage credits · /usage-credits to turn them on
+
+  Learn more: https://code.claude.com/docs/en/fast-mode
+
+  esc to cancel
+
+capture named-idle:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                     ◉ xhigh · /effort
+───────────────────────────────────────────────────────────────────────────────────────────────────────── Doorbell Lab ─
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent
+
+product state: rc=0 output='empty' stderr=''
+capture named-wrapped-draft:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                     ◉ xhigh · /effort
+───────────────────────────────────────────────────────────────────────────────────────────────────────── Doorbell Lab ─
+❯ Reply with exactly DOORBELL_LAB_REPLY_7391 and nothing else. This is a wrapped composer delivery check. This is a
+  wrapped composer delivery check. This is a wrapped composer delivery check. This is a wrapped composer delivery
+  check.
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+
+product state: rc=0 output='pending' stderr=''
+product content: rc=0 output='Reply with exactly DOORBELL_LAB_REPLY_7391 and nothing else. This is a wrapped composer delivery check. This is a wrapped composer delivery check. This is a wrapped composer delivery check. This is a wrapped composer delivery check.' stderr=''
+product clear: rc=0 output='' stderr=''
+product state: rc=0 output='empty' stderr=''
+product submit: rc=0 output='empty' stderr=''
+wrapped submit verdict empty
+capture named-reply:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+❯ Reply with exactly DOORBELL_LAB_REPLY_7391 and nothing else. This is a wrapped composer delivery check. This is a
+  wrapped composer delivery check. This is a wrapped composer delivery check. This is a wrapped composer delivery
+  check.
+  ⎿  You've hit your weekly limit · resets 10pm (Europe/Berlin)
+     /usage-credits to finish what you’re working on.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                              0 tokens
+───────────────────────────────────────────────────────────────────────────────────────────────────────── Doorbell Lab ─
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent
+
+capture named-context-popup:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+❯ Reply with exactly DOORBELL_LAB_REPLY_7391 and nothing else. This is a wrapped composer delivery check. This is a
+  wrapped composer delivery check. This is a wrapped composer delivery check. This is a wrapped composer delivery
+  check.
+  ⎿  You've hit your weekly limit · resets 10pm (Europe/Berlin)
+     /usage-credits to finish what you’re working on.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ❯ /context                               Show what fills the context
+    /doctor                                Health-check your setup and fix issues: installation, unused extensions,
+                                           duplicated or bloated memory files, slow hooks, updates, permissions
+    /higgsfield-marketplace-cards          Generate marketplace product image cards through Higgsfield: compliant main
+                                           image, secondary product images, and A+ style content modules. Use when th…
+───────────────────────────────────────────────────────────────────────────────────────────────────────── Doorbell Lab ─
+❯ /context
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+
+product content: rc=0 output='/context' stderr=''
+product clear: rc=0 output='' stderr=''
+product submit: rc=0 output='empty' stderr=''
+capture named-context-result:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+❯ Reply with exactly DOORBELL_LAB_REPLY_7391 and nothing else. This is a wrapped composer delivery check. This is a
+  wrapped composer delivery check. This is a wrapped composer delivery check. This is a wrapped composer delivery
+  check.
+  ⎿  You've hit your weekly limit · resets 10pm (Europe/Berlin)
+     /usage-credits to finish what you’re working on.
+
+❯ /context
+  ⎿  Context usage
+     ⛀ ⛀ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   Opus 5.5
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   claude-opus-5-5
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   1.8k/400k tokens (0.4%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   Estimated tokens by category
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ System prompt: 28 (<0.1%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ Messages: 1.7k (0.4%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛶ Free space: 365.2k (91%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛝ Autocompact buffer: 33k (8%)
+     ⛶ ⛶ ⛝ ⛝ ⛝ ⛝ ⛝ ⛝ ⛝ ⛝
+
+     Auto-compact window:  auto (400k tokens)
+
+
+
+
+
+
+
+
+
+                                                                                                              0 tokens
+───────────────────────────────────────────────────────────────────────────────────────────────────────── Doorbell Lab ─
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent
+
+product state: rc=0 output='empty' stderr=''
+capture named-exit-popup:
+
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   [local path redacted] · /rc
+
+
+❯ Reply with exactly DOORBELL_LAB_REPLY_7391 and nothing else. This is a wrapped composer delivery check. This is a
+  wrapped composer delivery check. This is a wrapped composer delivery check. This is a wrapped composer delivery
+  check.
+  ⎿  You've hit your weekly limit · resets 10pm (Europe/Berlin)
+     /usage-credits to finish what you’re working on.
+
+❯ /context
+  ⎿  Context usage
+     ⛀ ⛀ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   Opus 5.5
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   claude-opus-5-5
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   1.8k/400k tokens (0.4%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   Estimated tokens by category
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ System prompt: 28 (<0.1%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ Messages: 1.7k (0.4%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛶ Free space: 365.2k (91%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛝ Autocompact buffer: 33k (8%)
+     ⛶ ⛶ ⛝ ⛝ ⛝ ⛝ ⛝ ⛝ ⛝ ⛝
+
+     Auto-compact window:  auto (400k tokens)
+
+
+
+
+
+
+  ❯ /exit                                  Exit the CLI
+    /context                               Show what fills the context
+    /usage-credits                         Configure usage credits or request them from your admin when you hit a
+                                           limit
+───────────────────────────────────────────────────────────────────────────────────────────────────────── Doorbell Lab ─
+❯ /exit
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+
+product content: rc=0 output='/exit' stderr=''
+product clear: rc=0 output='' stderr=''
+product submit: rc=0 output='unknown' stderr=''
+capture named-exit-result:
+env -u FM_ROOT_OVERRIDE -u FM_STATE_OVERRIDE -u FM_DATA_OVERRIDE -u FM_CONFIG_OVERRIDE -u FM_PROJECTS_OVERRIDE -u NO_MIS
+TAKES_GATE -u FM_GATE_REFUSE_BYPASS FM_HOME=[local path redacted]
+A/.test-live/home CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --dangerously-skip-permissions --setting-sources use
+r --settings '{"disableAllHooks": true, "fastMode": false, "feedbackDrafts": "off", "statusLine": {"type": "command", "c
+ommand": "printf '"'"'  \u2192 repo git:(main)'"'"'"}}' --strict-mcp-config --mcp-config '{"mcpServers":{}}' --tools ''
+--system-prompt 'Reply with exactly the token requested. Do not use any tools.' --name 'Doorbell Lab'
+[redacted]@[redacted]:[local path redacted] env -u FM_ROOT_OVERR
+IDE -u FM_STATE_OVERRIDE -u FM_DATA_OVERRIDE -u FM_CONFIG_OVERRIDE -u FM_PROJECTS_OVERRIDE -u NO_MISTAKES_GATE -u FM_GAT
+E_REFUSE_BYPASS FM_HOME=[local path redacted] CL
+AUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --dangerously-skip-permissions --setting-sources user --settings '{"disa
+bleAllHooks": true, "fastMode": false, "feedbackDrafts": "off", "statusLine": {"type": "command", "command": "printf '"'
+"'  \u2192 repo git:(main)'"'"'"}}' --strict-mcp-config --mcp-config '{"mcpServers":{}}' --tools '' --system-prompt 'Rep
+ly with exactly the token requested. Do not use any tools.' --name 'Doorbell Lab'
+
+Resume this session with:
+claude --resume ad8c33cb-1a67-4a5a-b3ff-8f9c617c3c06
+[redacted]@[redacted]:[local path redacted]
+
+/exit registration exit=1  {"error":{"code":"agent_not_found","message":"agent target w2:p1 not found"},"id":"cli:agent:get"}
+
+capture adversarial-foreign-glyph:
+────────────────────────────────────────────────────────────────────── ✳ /fast ─
+❯ draft
+────────────────────────────────────────────────────────────────────────────────
+
+product state: rc=0 output='unknown' stderr=''
+capture adversarial-wrong-width:
+────────────────────────────────────────────────────────────────────── ↯ /fast ──
+❯ draft
+────────────────────────────────────────────────────────────────────────────────
+
+product state: rc=0 output='unknown' stderr=''
+capture adversarial-blank-wrap:
+────────────────────────────────────────────────────────────────────── ↯ /fast ─
+❯ draft
+
+────────────────────────────────────────────────────────────────────────────────
+
+product state: rc=0 output='unknown' stderr=''
+capture adversarial-box-edge-wrap:
+────────────────────────────────────────────────────────────────────── ↯ /fast ─
+❯ draft
+  │ boxed output │
+────────────────────────────────────────────────────────────────────────────────
+
+product state: rc=0 output='unknown' stderr=''
+capture adversarial-stale-envelope:
+────────────────────────────────────────────────────────────────────── ↯ /fast ─
+❯ draft
+────────────────────────────────────────────────────────────────────────────────
+later transcript output
+────────────────────────────────────────────────────────────────────────────────
+
+product state: rc=0 output='unknown' stderr=''
+lab teardown exit=0:  

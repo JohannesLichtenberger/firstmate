@@ -1,0 +1,43 @@
+[
+  {
+    "scenario": "lower-badge-idle",
+    "state": "empty",
+    "content": "",
+    "passed": true
+  },
+  {
+    "scenario": "lower-badge-wrapped",
+    "state": "pending",
+    "content": "fix the login bug",
+    "passed": true
+  },
+  {
+    "scenario": "lower-badge-popup",
+    "state": "pending",
+    "content": "/exit",
+    "passed": true
+  },
+  {
+    "scenario": "lower-title-idle",
+    "state": "empty",
+    "content": "",
+    "passed": true
+  },
+  {
+    "scenario": "lower-title-wrapped",
+    "state": "pending",
+    "content": "fix the login bug",
+    "passed": true
+  },
+  {
+    "scenario": "lower-title-popup",
+    "state": "pending",
+    "content": "/exit",
+    "passed": true
+  },
+  {
+    "scenario": "wrapped-steer-reply-after-reset",
+    "submit": "empty",
+    "reply": true
+  }
+]

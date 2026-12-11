@@ -1,0 +1,17 @@
+env -u FM_ROOT_OVERRIDE -u FM_STATE_OVERRIDE -u FM_DATA_OVERRIDE -u FM_CONFIG_OVERRIDE -u FM_PROJECTS_OVERRIDE -u NO_MIS
+TAKES_GATE -u FM_GATE_REFUSE_BYPASS FM_HOME={run-worktree}
+A/.test-live/home CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --dangerously-skip-permissions --setting-sources use
+r --settings '{"disableAllHooks": true, "fastMode": false, "feedbackDrafts": "off", "statusLine": {"type": "command", "c
+ommand": "printf '"'"'  \u2192 repo git:(main)'"'"'"}}' --strict-mcp-config --mcp-config '{"mcpServers":{}}' --tools ''
+--system-prompt 'Reply with exactly the token requested. Do not use any tools.' --name 'Doorbell Lab'
+johannes@luna:~/.no-mistakes/worktrees/9c4a5d176644/01M9KCT5J3S2WB3KBQE0FSHBBA/.test-live/scenario$ env -u FM_ROOT_OVERR
+IDE -u FM_STATE_OVERRIDE -u FM_DATA_OVERRIDE -u FM_CONFIG_OVERRIDE -u FM_PROJECTS_OVERRIDE -u NO_MISTAKES_GATE -u FM_GAT
+E_REFUSE_BYPASS FM_HOME={run-worktree}/.test-live/home CL
+AUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --dangerously-skip-permissions --setting-sources user --settings '{"disa
+bleAllHooks": true, "fastMode": false, "feedbackDrafts": "off", "statusLine": {"type": "command", "command": "printf '"'
+"'  \u2192 repo git:(main)'"'"'"}}' --strict-mcp-config --mcp-config '{"mcpServers":{}}' --tools '' --system-prompt 'Rep
+ly with exactly the token requested. Do not use any tools.' --name 'Doorbell Lab'
+
+Resume this session with:
+claude --resume ad8c33cb-1a67-4a5a-b3ff-8f9c617c3c06
+johannes@luna:~/.no-mistakes/worktrees/9c4a5d176644/01M9KCT5J3S2WB3KBQE0FSHBBA/.test-live/scenario$

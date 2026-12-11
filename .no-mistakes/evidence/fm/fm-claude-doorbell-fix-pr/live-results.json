@@ -1,0 +1,33 @@
+[
+  {
+    "scenario": "fresh-fast-mode",
+    "badge": false,
+    "state": "empty"
+  },
+  {
+    "scenario": "wrapped-steer",
+    "submit": "empty",
+    "reply": false
+  },
+  {
+    "scenario": "/context",
+    "submit": "empty",
+    "passed": true
+  },
+  {
+    "scenario": "/exit",
+    "submit": "unknown",
+    "passed": true
+  },
+  {
+    "scenario": "malformed-envelopes",
+    "passed": true,
+    "cases": [
+      "foreign-glyph",
+      "wrong-width",
+      "blank-wrap",
+      "box-edge-wrap",
+      "stale-envelope"
+    ]
+  }
+]
