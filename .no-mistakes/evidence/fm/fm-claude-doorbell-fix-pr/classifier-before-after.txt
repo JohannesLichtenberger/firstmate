@@ -1,0 +1,20 @@
+Same real Herdr 0.9.0 pane captures, replayed through the pre-fix and post-fix classifier
+(harness named claude, herdr capability descriptor styled=1 cursor=0 identity=1 cortex=ask).
+need-identity is the classifier asking the adapter for its native identity probe; the live
+adapter run resolved those to empty / pending (see herdr-badge-adapter.out).
+
+BEFORE     exit-popup       verdict=pending  content_rc=0 content=[/exit Exit the CLI /context Visualize context]
+BEFORE     foreign-glyph    verdict=unknown  content_rc=1 content=[]
+BEFORE     idle             verdict=unknown  content_rc=1 content=[]
+BEFORE     idle-statusline  verdict=pending  content_rc=0 content=[old prompt response text]
+BEFORE     stale            verdict=need-identity content_rc=0 content=[later transcript output]
+BEFORE     typed            verdict=unknown  content_rc=1 content=[]
+BEFORE     width-mismatch   verdict=unknown  content_rc=1 content=[]
+
+AFTER      exit-popup       verdict=need-identity content_rc=0 content=[/exit]
+AFTER      foreign-glyph    verdict=unknown  content_rc=1 content=[]
+AFTER      idle             verdict=empty    content_rc=0 content=[]
+AFTER      idle-statusline  verdict=need-identity content_rc=0 content=[]
+AFTER      stale            verdict=need-identity content_rc=0 content=[later transcript output]
+AFTER      typed            verdict=pending  content_rc=0 content=[: Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 't.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.]
+AFTER      width-mismatch   verdict=unknown  content_rc=1 content=[]

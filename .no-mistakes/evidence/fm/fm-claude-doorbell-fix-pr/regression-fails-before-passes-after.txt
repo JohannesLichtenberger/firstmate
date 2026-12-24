@@ -1,0 +1,10 @@
+tests/fm-composer-lib.test.sh run against the PRE-FIX classifier (base ed7ea46a) - tail:
+ok - matrix: grok's real oversized titled bottom is empty while typed and unproved panes stay safe
+ok - matrix: claude's titled top rule proves an idle composer empty and a draft pending (#5601, #5558)
+not ok - fast-badge claude idle on herdr: expected empty, got 'unknown'
+exit status: 1 (the new fast-badge regression reproduces the reported failure)
+
+the same file against the fixed classifier (2d74dd7e) - tail:
+ok - matrix: claude's fast-mode badge top rule proves an idle composer empty and a wrapped doorbell pending
+ok - matrix: titled/badge envelopes prove footer and popup ownership before candidate selection
+exit status: 0

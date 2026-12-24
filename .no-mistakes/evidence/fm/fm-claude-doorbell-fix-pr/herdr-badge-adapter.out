@@ -1,0 +1,87 @@
+lab session: fm-lab-badge-doorbell-1610004-17327
+lab pane:    w1:p1
+
+===== STATE: idle (idle fast-mode badge composer) =====
+  pane| 2:                                                                                                   ◉ xhigh · /effort
+  pane| 3:───────────────────────────────────────────────────────────────────────────────────────────────────────────── ↯ /fast ─
+  pane| 4:❯
+  pane| 5:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 6:  firstmate on HEAD | Opus 5.5
+  pane| 7:  ⏵⏵ bypass permissions on (shift+tab to cycle)
+  composer_state  FM_COMPOSER_HARNESS=claude  -> empty
+  composer_state  FM_COMPOSER_HARNESS=codex   -> unknown
+  composer_state  FM_COMPOSER_HARNESS=<unset> -> unknown
+  composer_content (harness=claude) rc=0 []
+
+===== STATE: typed (typed wrapped doorbell) =====
+  pane| 2:                                                                                                   ◉ xhigh · /effort
+  pane| 3:─────────────────────────────────────────────────────────────────────────────────────────────────────────────────── ↯ ─
+  pane| 4:❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 't.inbox' steering inbox, read and act on each
+  pane| 5:   in numeric order, then mv each into its handled/.
+  pane| 6:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 7:  firstmate on HEAD | Opus 5.5
+  pane| 8:  ⏵⏵ bypass permissions on (shift+tab to cycle)
+  composer_state  FM_COMPOSER_HARNESS=claude  -> pending
+  composer_state  FM_COMPOSER_HARNESS=codex   -> unknown
+  composer_state  FM_COMPOSER_HARNESS=<unset> -> unknown
+  composer_content (harness=claude) rc=0 [: Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 't.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.]
+  payload_shown=yes
+
+===== STATE: idle-statusline (idle badge + statusline footer + earlier transcript prompt) =====
+  pane| 1:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 2:❯ old prompt
+  pane| 3:response text
+  pane| 4:───────────────────────────────────────────────────────────────────────────────────────────────────────────── ↯ /fast ─
+  pane| 5:❯
+  pane| 6:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 7:  → repo git:(main)
+  pane| 8:  ⏵⏵ bypass permissions on (shift+tab to cycle)
+  composer_state  FM_COMPOSER_HARNESS=claude  -> empty
+  composer_state  FM_COMPOSER_HARNESS=codex   -> pending
+  composer_state  FM_COMPOSER_HARNESS=<unset> -> pending
+  composer_content (harness=claude) rc=0 []
+
+===== STATE: exit-popup (typed /exit behind the command popup, statusline + transcript) =====
+  pane| 1:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 2:❯ old prompt
+  pane| 3:response text
+  pane| 4:─────────────────────────────────────────────────────────────────────────────────────────────────────────────────── ↯ ─
+  pane| 5:❯ /exit
+  pane| 6:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 7:  → repo git:(main)
+  pane| 8:  ⏵⏵ bypass permissions on (shift+tab to cycle)
+  pane| 9:  ❯ /exit    Exit the CLI
+  pane| 10:    /context    Visualize context
+  composer_state  FM_COMPOSER_HARNESS=claude  -> pending
+  composer_state  FM_COMPOSER_HARNESS=codex   -> pending
+  composer_state  FM_COMPOSER_HARNESS=<unset> -> pending
+  composer_content (harness=claude) rc=0 [/exit]
+
+===== ADVERSARIAL STATE: stale (a badge envelope stranded above later transcript output) =====
+  pane| 1:───────────────────────────────────────────────────────────────────────────────────────────────────────────── ↯ /fast ─
+  pane| 2:❯
+  pane| 3:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 4:later transcript output
+  pane| 5:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  composer_state (harness=claude) -> unknown (must be unknown)
+  RESULT: refused as required
+
+===== ADVERSARIAL STATE: foreign-glyph (a foreign non-ASCII glyph in the top rule) =====
+  pane| 2:                                                                                                   ◉ xhigh · /effort
+  pane| 3:───────────────────────────────────────────────────────────────────────────────────────────────────────────── ✳ /fast ─
+  pane| 4:❯
+  pane| 5:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 6:  firstmate on HEAD | Opus 5.5
+  composer_state (harness=claude) -> unknown (must be unknown)
+  RESULT: refused as required
+
+===== ADVERSARIAL STATE: width-mismatch (a badge rule one column wider than its closing rule) =====
+  pane| 2:                                                                                                   ◉ xhigh · /effort
+  pane| 3:───────────────────────────────────────────────────────────────────────────────────────────────────────────── ↯ /fast ─
+  pane| 4:❯
+  pane| 5:──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  pane| 6:  firstmate on HEAD | Opus 5.5
+  composer_state (harness=claude) -> unknown (must be unknown)
+  RESULT: refused as required
+
+done

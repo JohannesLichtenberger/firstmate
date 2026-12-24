@@ -1,0 +1,12 @@
+31:                                                   ⠠
+32:✻           *                                                                        ✻
+33:                                                                          *
+34:                                                                                                    /snow to turn off
+35:                 tmux focus-events off · add 'set -g focus-events on' to ~/.tmux.conf and reattach for focus tracking
+36:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37:❯ Try "fix typecheck errors"
+38:───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39:  01MAMGRHNTBNSCFJAW9MJGAJAE on HEAD | Opus 5.5
+40:  ⏵⏵ auto mode on (shift+tab to cycle) · ← 1 agent
+--- badge present in top rule? ---
+matching rule rows: 0

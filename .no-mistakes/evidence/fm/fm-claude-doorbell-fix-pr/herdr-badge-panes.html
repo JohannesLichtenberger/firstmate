@@ -1,0 +1,69 @@
+<!doctype html><meta charset="utf-8"><title>Claude fast-mode badge doorbell fix - live Herdr evidence</title>
+<style>
+body{background:#14161a;color:#d7dae0;font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding:32px 28px;}
+h1{font-size:22px;margin:0 0 4px}
+p.lede{color:#9aa3af;margin:0 0 28px;max-width:116ch}
+section{margin:0 0 34px}
+h2{font-size:16px;margin:0 0 2px;color:#f0f3f7}
+p.cap{color:#8b94a2;margin:0 0 10px;font-size:13px;max-width:116ch}
+pre.term{background:#0b0d10;border:1px solid #262b33;border-radius:8px;padding:12px 14px;overflow-x:auto;
+ font:12.5px/1.35 "JetBrains Mono",Menlo,Consolas,monospace;color:#cfd4dc;white-space:pre}
+table.verdicts{border-collapse:collapse;margin-top:10px;font-size:13px}
+table.verdicts th,table.verdicts td{border:1px solid #2a303a;padding:5px 10px;text-align:left;font-family:Menlo,Consolas,monospace}
+table.verdicts th{background:#1b1f26;color:#9aa3af;font-family:inherit}
+td.bad{color:#ff8484}td.good{color:#7ee081}
+</style>
+<h1>Claude Code fast-mode badge &mdash; steering doorbell fix, driven live on Herdr 0.9.0</h1>
+<p class="lede">Each pane below is a <strong>real Herdr 0.9.0 lab pane</strong>, captured with the product's own
+<code>pane read --source visible --format ansi</code> and re-rendered here with its original colours. The verdicts under
+each pane come from firstmate's real backend adapter (<code>fm_backend_herdr_composer_state</code> /
+<code>fm_backend_herdr_composer_content</code>) run against that same live pane, with the task's recorded harness named as
+<code>claude</code> &mdash; the way <code>fm-send</code>, <code>fm-watch</code>, <code>fm-procevent</code> and
+<code>fm-control</code> name it. The &ldquo;before&rdquo; column is the same captures replayed through the pre-fix
+classifier from the base commit. The composer shapes are Claude Code's documented fast-mode screens: this machine's Claude
+login cannot enable fast mode, so the vendor screen is reproduced byte-for-byte from the recorded capture while every
+firstmate component in the path is the real one.</p>
+<section><h2>1. Idle fast-mode badge composer (the doorbell-blocking shape)</h2><p class="cap">Fresh Claude session: the top rule carries the orange fast-mode badge and dim /fast. Herdr has no cursor row, so this is the read every steering doorbell depends on.</p><pre class="term">&nbsp;
+                                                                                                   ◉ xhigh · /effort
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────── </span><span style="color:rgb(255,120,20)">↯ </span><span style="opacity:.55">/fast </span><span style="color:rgb(136,136,136)">─</span>
+❯ 
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+  firstmate on HEAD | Opus 5.5
+  ⏵⏵ bypass permissions on (shift+tab to cycle)</pre><table class="verdicts"><tr><th>read</th><th>before the fix (base ed7ea46a)</th><th>after the fix (2d74dd7e)</th></tr><tr><td>fm_backend_herdr_composer_state</td><td class="bad">unknown  -&gt; Herdr refuses the doorbell (send-failed, &quot;doorbell did not reach&quot;)</td><td class="good">empty  -&gt; the doorbell is delivered</td></tr><tr><td>fm_backend_herdr_composer_content</td><td class="bad">rc=1 (pre-type empty-composer read fails)</td><td class="good">rc=0, empty draft</td></tr></table></section><section><h2>2. The typed steering doorbell, wrapped onto a second composer row</h2><p class="cap">The badge shortens to a bare glyph once text is typed, and the 119-column payload wraps. The payload proof must read the whole draft back before Enter.</p><pre class="term">&nbsp;
+                                                                                                   ◉ xhigh · /effort
+<span style="color:rgb(136,136,136)">─────────────────────────────────────────────────────────────────────────────────────────────────────────────────── </span><span style="color:rgb(255,120,20)">↯ </span><span style="color:rgb(136,136,136)">─</span>
+❯ : Firstmate instruction waiting: list &quot;$FM_TASK_INBOX&quot;/*.msg in your &#x27;t.inbox&#x27; steering inbox, read and act on each
+   in numeric order, then mv each into its handled/.
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+  firstmate on HEAD | Opus 5.5
+  ⏵⏵ bypass permissions on (shift+tab to cycle)</pre><table class="verdicts"><tr><th>read</th><th>before the fix (base ed7ea46a)</th><th>after the fix (2d74dd7e)</th></tr><tr><td>fm_backend_herdr_composer_state</td><td class="bad">unknown</td><td class="good">pending</td></tr><tr><td>fm_backend_herdr_composer_content</td><td class="bad">rc=1 (nothing extractable)</td><td class="good">the complete doorbell line, both wrapped rows</td></tr><tr><td>fm_backend_herdr_composer_payload_shown</td><td class="bad">no  -&gt; Enter is withheld</td><td class="good">yes -&gt; Enter is sent</td></tr></table></section><section><h2>3. Idle badge composer under a statusLine, with an earlier transcript prompt above</h2><p class="cap">The review round-2 shape: a solid transcript rule and an older prompt sit above the live composer, and a supported statusLine sits below it.</p><pre class="term"><span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+❯ old prompt
+response text
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────── </span><span style="color:rgb(255,120,20)">↯ </span><span style="opacity:.55">/fast </span><span style="color:rgb(136,136,136)">─</span>
+❯ 
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+  → repo git:(main)
+  ⏵⏵ bypass permissions on (shift+tab to cycle)</pre><table class="verdicts"><tr><th>read</th><th>before the fix (base ed7ea46a)</th><th>after the fix (2d74dd7e)</th></tr><tr><td>fm_backend_herdr_composer_state</td><td class="bad">pending -&gt; every doorbell to this worker is skipped</td><td class="good">empty</td></tr><tr><td>fm_backend_herdr_composer_content</td><td class="bad">&quot;old prompt response text&quot; (the transcript, misread as a live draft)</td><td class="good">empty draft (no footer, no transcript)</td></tr></table></section><section><h2>4. A typed /exit behind Claude&#x27;s command popup (guarded exit / relaunch)</h2><p class="cap">fm-control types /exit and must read exactly that command back before submitting it; the popup rows below the composer must not become the payload.</p><pre class="term"><span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+❯ old prompt
+response text
+<span style="color:rgb(136,136,136)">─────────────────────────────────────────────────────────────────────────────────────────────────────────────────── </span><span style="color:rgb(255,120,20)">↯ </span><span style="color:rgb(136,136,136)">─</span>
+❯ /exit
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+  → repo git:(main)
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+  ❯ /exit    Exit the CLI
+    /context    Visualize context</pre><table class="verdicts"><tr><th>read</th><th>before the fix (base ed7ea46a)</th><th>after the fix (2d74dd7e)</th></tr><tr><td>fm_backend_herdr_composer_state</td><td class="bad">pending</td><td class="good">pending</td></tr><tr><td>fm_backend_herdr_composer_content</td><td class="bad">&quot;/exit Exit the CLI /context Visualize context&quot; -&gt; proof fails, exit is cleared</td><td class="good">/exit  -&gt; proven and submitted</td></tr></table></section><section><h2>5. Adversarial: a badge envelope stranded above later transcript output</h2><p class="cap">Stale scrollback must stay refused. Injecting into this pane would type into whatever is actually live below it.</p><pre class="term"><span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────── </span><span style="color:rgb(255,120,20)">↯ </span><span style="opacity:.55">/fast </span><span style="color:rgb(136,136,136)">─</span>
+❯ 
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+later transcript output
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span></pre><table class="verdicts"><tr><th>read</th><th>verdict on this pane</th></tr><tr><td>fm_backend_herdr_composer_state</td><td class="good">unknown - refused, as required</td></tr></table></section><section><h2>6. Adversarial: a foreign non-ASCII glyph in the same rule position</h2><p class="cap">Only Claude&#x27;s documented fast-mode badge is mapped; any other non-ASCII glyph must still leave residue and refuse the shape.</p><pre class="term">&nbsp;
+                                                                                                   ◉ xhigh · /effort
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────── </span><span style="color:rgb(255,120,20)">✳ </span><span style="opacity:.55">/fast </span><span style="color:rgb(136,136,136)">─</span>
+❯ 
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+  firstmate on HEAD | Opus 5.5</pre><table class="verdicts"><tr><th>read</th><th>verdict on this pane</th></tr><tr><td>fm_backend_herdr_composer_state</td><td class="good">unknown - refused, as required</td></tr></table></section><section><h2>7. Adversarial: the badge counts as exactly one column</h2><p class="cap">The top rule is one column wider than its closing rule. If the badge were treated as a wildcard the width check would pass and an unproven envelope would be accepted.</p><pre class="term">&nbsp;
+                                                                                                   ◉ xhigh · /effort
+<span style="color:rgb(136,136,136)">───────────────────────────────────────────────────────────────────────────────────────────────────────────── </span><span style="color:rgb(255,120,20)">↯ </span><span style="opacity:.55">/fast </span><span style="color:rgb(136,136,136)">─</span>
+❯ 
+<span style="color:rgb(136,136,136)">──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</span>
+  firstmate on HEAD | Opus 5.5</pre><table class="verdicts"><tr><th>read</th><th>verdict on this pane</th></tr><tr><td>fm_backend_herdr_composer_state</td><td class="good">unknown - refused, as required</td></tr></table></section>

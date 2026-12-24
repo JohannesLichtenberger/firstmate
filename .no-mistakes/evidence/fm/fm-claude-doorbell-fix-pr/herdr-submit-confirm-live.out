@@ -1,0 +1,5 @@
+ok - live Herdr submit confirm: Claude Code (2.1.358 (Claude Code)) on herdr 0.9.0 reports empty and renders the requested reply in isolated session fm-lab-herdr-submit-con-1532616-30457
+ok - live Herdr submit confirm: Claude Code (2.1.358 (Claude Code)) on herdr 0.9.0 submits a U+2063 away-supervisor payload whose read-back drops the mark
+ok - live Herdr submit confirm: Claude Code (2.1.358 (Claude Code)) on herdr 0.9.0 proves and submits a typed /context behind its command popup and renders its report
+ok - live Herdr submit confirm: Claude Code (2.1.358 (Claude Code)) on herdr 0.9.0 proves and submits a typed /exit behind its command popup
+EXIT=0
